@@ -84,6 +84,10 @@ mkdir -p ~/.claude/skills/log
 3. 透明性：失敗や問題は即座に報告する
 4. 不可逆操作の禁止：削除など取り消せない操作は行わない
 
+## いまどこにいるか
+現在地（これまでの流れ・いまの状態・決まっていないこと）は
+Obsidian Vault の `~/Documents/AI-memo/【全体地図】朝の会アプリ.md` が正。作業の前に読む。
+
 ## 作業記録（索引）
 
 **本文は Obsidian Vault `~/Documents/AI-memo/【開発記録】YYYY-MM.md` にある**（Vault に無いものは `docs/作業記録/YYYY-MM.md`）。
